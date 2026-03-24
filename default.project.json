@@ -1,0 +1,155 @@
+{
+  "name": "Catch Zaiko",
+  "tree": {
+    "$className": "DataModel",
+    "ReplicatedStorage": {
+      "$className": "ReplicatedStorage",
+      "Config": {
+        "$path": "Config.lua"
+      },
+      "RabbitAvatar": {
+        "$path": "RabbitAvatar.rbxm"
+      },
+      "HunterBotA": {
+        "$path": "HunterBotA.rbxm"
+      },
+      "HunterBotB": {
+        "$path": "HunterBotB.rbxm"
+      },
+      "RemoteEvents": {
+        "$className": "Folder"
+      }
+    },
+    "ServerStorage": {
+      "$className": "ServerStorage",
+      "Tools": {
+        "$className": "Folder",
+        "CarrotLauncher": {
+          "$className": "Tool",
+          "$properties": {
+            "CanBeDropped": false,
+            "RequiresHandle": false
+          },
+          "LocalScript": {
+            "$path": "CarrotLauncher.client.lua"
+          }
+        },
+        "BananaTool": {
+          "$className": "Tool",
+          "$properties": {
+            "CanBeDropped": false,
+            "RequiresHandle": false
+          },
+          "LocalScript": {
+            "$path": "BananaTool.client.lua"
+          }
+        },
+        "EnergyDrinkTool": {
+          "$className": "Tool",
+          "$properties": {
+            "CanBeDropped": false,
+            "RequiresHandle": false
+          },
+          "LocalScript": {
+            "$path": "EnergyDrinkTool.client.lua"
+          }
+        },
+        "NetTool": {
+          "$className": "Tool",
+          "$properties": {
+            "CanBeDropped": false,
+            "RequiresHandle": false
+          },
+          "LocalScript": {
+            "$path": "NetTool.client.lua"
+          }
+        },
+        "ShieldTool": {
+          "$className": "Tool",
+          "$properties": {
+            "CanBeDropped": false,
+            "RequiresHandle": false
+          },
+          "LocalScript": {
+            "$path": "ShieldTool.client.lua"
+          }
+        }
+      }
+    },
+    "ServerScriptService": {
+      "$className": "ServerScriptService",
+      "Initialize": {
+        "$path": "Initialize.server.lua"
+      },
+      "CarrotServer": {
+        "$path": "CarrotServer.lua"
+      },
+      "RabbitCostume": {
+        "$path": "RabbitCostume.lua"
+      },
+      "BananaServer": {
+        "$path": "BananaServer.lua"
+      },
+      "GadgetsServer": {
+        "$path": "GadgetsServer.lua"
+      },
+      "EconomyServer": {
+        "$path": "EconomyServer.lua"
+      },
+      "GameManager": {
+        "$path": "GameManager.lua"
+      },
+      "PlayerStats": {
+        "$path": "PlayerStats.lua"
+      },
+      "PracticeBots": {
+        "$path": "PracticeBots.lua"
+      },
+      "StatusEffects": {
+        "$path": "StatusEffects.lua"
+      },
+      "Portals": {
+        "$path": "Portals.lua"
+      },
+      "TerrainTweaks": {
+        "$path": "TerrainTweaks.lua"
+      },
+      "FarmArena": {
+        "$className": "Folder",
+        "FarmArenaBuilder": {
+          "$path": "FarmArenaBuilder.lua"
+        },
+        "InitFarmArena": {
+          "$path": "InitFarmArena.lua"
+        },
+        "ArenaRuntime": {
+          "$path": "ArenaRuntime.lua"
+        }
+      }
+    },
+    "StarterGui": {
+      "$className": "StarterGui",
+      "ShopGui": {
+        "$className": "ScreenGui",
+        "$properties": {
+          "ResetOnSpawn": false
+        },
+        "LocalScript": {
+          "$path": "ShopGui.client.lua"
+        }
+      }
+    },
+    "StarterPlayer": {
+      "$className": "StarterPlayer",
+      "StarterPlayerScripts": {
+        "$className": "StarterPlayerScripts",
+        "RoundClient": {
+          "$path": "RoundClient.client.lua"
+        }
+      }
+    },
+    "Workspace": {
+      "$className": "Workspace"
+    }
+  }
+}

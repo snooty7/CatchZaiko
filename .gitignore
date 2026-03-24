@@ -1,0 +1,20 @@
+# Generated Roblox place builds
+*.rbxl
+*.rbxlx
+*.lock
+
+# Raw download/import assets
+*.zip
+*.fbx
+*.obj
+*.glb
+*.gltf
+*.blend
+*.fbm/
+
+# Windows noise
+Thumbs.db
+Desktop.ini
+
+# Editor noise
+.DS_Store
